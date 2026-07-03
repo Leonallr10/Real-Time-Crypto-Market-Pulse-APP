@@ -4,11 +4,11 @@ A single-page cryptocurrency dashboard built for **Task 1** from the Junior Deve
 
 ## Live Demo
 
-> Add your hosted URL here (e.g. Vercel, Netlify, or Cloudflare Pages).
+https://real-time-crypto-market-pulse-app-8-nu.vercel.app/
 
 ## Repository
 
-> Add your public GitHub repository URL here.
+https://github.com/Leonallr10/Real-Time-Crypto-Market-Pulse-APP/
 
 ## Features
 
